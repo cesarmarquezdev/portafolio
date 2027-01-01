@@ -38,7 +38,7 @@ Catálogo con carrito y pedidos por WhatsApp, desplegado en un servidor propio.
 ![Página principal de La del Malecón](img/la-del-malecon.png)
 
 ## 5. App móvil para un gimnasio
-React Native, Expo, TypeScript, Node.js (Hono), PostgreSQL, Docker
+Desarrollada junto a otro programador · React Native, Expo, TypeScript, Node.js (Hono), PostgreSQL, Docker
 
 - **Entrenador:** crea rutinas y las asigna a cada socio.
 - **Socio:** registra sus entrenamientos y ve su progreso y asistencia.
